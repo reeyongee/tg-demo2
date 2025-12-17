@@ -24,11 +24,9 @@ const WavyMaterial = shaderMaterial(
 )
 extend({ WavyMaterial })
 
-declare global {
-    namespace JSX {
-        interface IntrinsicElements {
-            wavyMaterial: any
-        }
+declare module '@react-three/fiber' {
+    interface ThreeElements {
+        wavyMaterial: any
     }
 }
 

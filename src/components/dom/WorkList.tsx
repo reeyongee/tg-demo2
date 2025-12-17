@@ -7,9 +7,9 @@ import gsap from 'gsap'
 import { useStore } from '@/store/useStore'
 
 export default function WorkList() {
-    const colRef1 = useRef<HTMLUListElement>(null)
-    const colRef2 = useRef<HTMLUListElement>(null)
-    const colRef3 = useRef<HTMLUListElement>(null)
+    const colRef1 = useRef<HTMLLIElement>(null)
+    const colRef2 = useRef<HTMLLIElement>(null)
+    const colRef3 = useRef<HTMLLIElement>(null)
 
     // Columns separation
     const col1Projects = PROJECTS.filter((_, i) => i % 3 === 0)

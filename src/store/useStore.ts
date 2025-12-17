@@ -15,6 +15,12 @@ interface State {
     // Image trail toggle
     trailEnabled: boolean
     toggleTrail: () => void
+    // Work page to project page transition
+    transitioningToProject: string | null
+    setTransitioningToProject: (projectId: string | null) => void
+    // Hovered project in work page list
+    hoveredProject: string | null
+    setHoveredProject: (projectSlug: string | null) => void
 }
 
 export const useStore = create<State>((set) => ({
@@ -28,6 +34,10 @@ export const useStore = create<State>((set) => ({
     setSceneAnimator: (animator) => set({ sceneAnimator: animator }),
     trailEnabled: true,
     toggleTrail: () => set((state) => ({ trailEnabled: !state.trailEnabled })),
+    transitioningToProject: null,
+    setTransitioningToProject: (projectId) => set({ transitioningToProject: projectId }),
+    hoveredProject: null,
+    setHoveredProject: (projectSlug) => set({ hoveredProject: projectSlug }),
 }))
 
 
